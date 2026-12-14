@@ -92,8 +92,8 @@
                         {
                             "type": "git",
                             "url": "https://github.com/libical/libical.git",
-                            "tag": "v4.0.8",
-                            "commit": "db6945e79fc39e6b14c1f8450130ba18c6a1ae91",
+                            "tag": "v4.0.9",
+                            "commit": "5eb029ec372abf567babddda1ed2ae1d53894465",
                             "x-checker-data": {
                                 "type": "git",
                                 "tag-pattern": "^v([\\d.]+)$"
